@@ -42,6 +42,8 @@
 
 </p>
 
+* 💼 ML Engineer at Amazon since June 2026, building neurosymbolic planners for fulfillment center robotics.
+
 * 📖 PhD in Data Science & Engineering, [The University of Tennessee](https://bredesencenter.utk.edu/the-data-science-and-engineering-phd/), May 2026. Advised by Hairong Qi at the [AICIP Lab](https://aicip.github.io/research.htm).
 
 * 🎓 Research focus: **masked representation learning** and **computer vision**. Side trips through LLMs and remote sensing.
